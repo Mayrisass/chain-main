@@ -282,3 +282,5 @@ replace (
 	github.com/jhump/protoreflect => github.com/jhump/protoreflect v1.9.0
 	github.com/syndtr/goleveldb => github.com/syndtr/goleveldb v1.0.1-0.20210819022825-2ae1ddf74ef7
 )
+
+replace golang.org/x/crypto v0.49.0 => patch.socket.dev/gopatch/0f27f041-20cb-46aa-bef4-13ec8df44b83 v0.49.0-socketpatch.1
